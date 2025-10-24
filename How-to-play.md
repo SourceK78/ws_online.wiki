@@ -1,3 +1,13 @@
+# Connecting the serial port
+
+1. Connect the WonderSwan to your PC using a serial communication cable.
+
+2. Find the serial cable port in "Ports (COM & LPT)" in Device Manager.
+<img alt="image" src="https://github.com/user-attachments/assets/4c78c546-caef-4303-92c5-dc9312cbe6c4" />
+
+3. Open the port properties and check the "Bits per second" value in the "Port Settings" tab. It seems that the value is determined by the game. Choose either 9600 or 38400.
+<img width="465" height="518" alt="image" src="https://github.com/user-attachments/assets/c0ce7788-0128-4808-b37e-ccd99af8b521" />
+
 # Connect to server
 1. Access the WonderSwan Online server.
 <img alt="ws_online-01" src="https://github.com/user-attachments/assets/bf31d9bf-b5c7-4b6b-9a22-d0cde0d5ba4a" />
