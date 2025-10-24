@@ -12,7 +12,8 @@
 1. Access the WonderSwan Online server.
 <img alt="ws_online-01" src="https://github.com/user-attachments/assets/bf31d9bf-b5c7-4b6b-9a22-d0cde0d5ba4a" />
 
-2. Enter the Client ID if necessary and click "Connect to Serial Port". You can leave it as the default.
+2. Enter the Client ID if necessary and click "Connect to Serial Port". You can leave it as the default.  
+Also, make sure to select the baud rate to match your serial cable.
 <img alt="ws_online-02" src="https://github.com/user-attachments/assets/fcc66df2-4a2e-422d-8e35-c622cb1382e7" />
 
 3. Select the port to which the WonderSwan is connected and click "Connect."
